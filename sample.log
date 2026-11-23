@@ -1,0 +1,22 @@
+2005-06-03 15:42:50 KERNEL INFO instruction cache parity error corrected
+2005-06-03 15:42:51 KERNEL INFO generating core.2275
+2005-06-03 15:42:53 KERNEL INFO generating core.2276
+2005-06-03 15:43:01 APP INFO user root connected to 192.168.0.12
+2005-06-03 15:43:05 APP INFO user admin connected to 192.168.0.37
+2005-06-03 15:43:09 KERNEL INFO instruction cache parity error corrected
+2005-06-03 15:43:12 APP INFO loading config from /var/app/config/settings.yaml
+2005-06-03 15:43:20 KERNEL INFO 3 ddr error(s) detected and corrected on rank 0, symbol 18, bit 5
+2005-06-03 15:43:21 KERNEL INFO 1 ddr error(s) detected and corrected on rank 0, symbol 4, bit 2
+2005-06-03 15:43:40 MMCS INFO idoproxydb hit ASSERT condition: ASSERT expression=0
+2005-06-03 15:44:02 KERNEL FATAL data TLB error interrupt
+2005-06-03 15:44:02 KERNEL FATAL machine check interrupt (bit=0x1d): L2 dcache unit data parity error
+2005-06-03 15:44:03 KERNEL FATAL rts: kernel terminated for reason 1004
+2005-06-03 15:44:10 APP INFO user guest connected to 10.0.0.5
+2005-06-03 15:44:15 KERNEL INFO generating core.2301
+2005-06-03 15:44:30 APP WARNING ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.116:33569)
+2005-06-03 15:44:31 APP WARNING ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.116:33570)
+2005-06-03 15:44:50 KERNEL INFO instruction cache parity error corrected
+2005-06-03 15:45:00 APP INFO loading config from /etc/ciod/ciod.conf
+2005-06-03 15:45:12 KERNEL FATAL kernel panic: ksoftirqd/0 not responding
+2005-06-03 15:45:13 KERNEL FATAL rts: kernel terminated for reason 1001
+2005-06-03 15:45:30 APP INFO user root connected to 192.168.0.12

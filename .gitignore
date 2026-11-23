@@ -1,0 +1,16 @@
+# 数据集请从 LogHub 获取（见 README），不随仓库分发
+data/
+
+# 生成的向量、模型和中间文件，体积大且可由脚本重新生成
+*.npy
+*.npz
+*.onnx
+*.pt
+*.log
+!sample.log
+embeddings.csv
+qtybert_model/
+student_model/
+
+__pycache__/
+.DS_Store
